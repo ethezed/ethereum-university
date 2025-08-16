@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layer 2 Scaling Solutions - Ethereum University</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-cube"></i>
+                <span>Ethereum University</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="blockchain.html" class="nav-link">Blockchain</a></li>
+                <li><a href="nft.html" class="nav-link">NFTs</a></li>
+                <li><a href="dao.html" class="nav-link">DAOs</a></li>
+                <li><a href="defi.html" class="nav-link">DeFi</a></li>
+                <li><a href="layer2.html" class="nav-link active">Layer 2</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Layer 2 Scaling Solutions</h1>
+                <p class="page-subtitle">Making blockchain faster, cheaper, and more scalable</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>The Blockchain Scaling Trilemma</h2>
+                        <p>The blockchain trilemma states that blockchain systems can only optimize for two of three key properties: decentralization, security, and scalability. Most blockchains struggle to achieve all three simultaneously.</p>
+                        <p>Layer 1 blockchains like Ethereum prioritize decentralization and security but sacrifice scalability, resulting in high fees and slow transaction times during network congestion.</p>
+                        <p>Layer 2 solutions aim to solve this by building on top of existing blockchains, inheriting their security while dramatically improving scalability and reducing costs.</p>
+                    </div>
+                    <div class="content-visual">
+                        <div class="trilemma-demo">
+                            <h4>The Blockchain Trilemma</h4>
+                            <div class="trilemma-triangle">
+                                <div class="vertex security">
+                                    <div class="vertex-icon">🛡️</div>
+                                    <h5>Security</h5>
+                                    <p>Resistance to attacks</p>
+                                </div>
+                                <div class="vertex decentralization">
+                                    <div class="vertex-icon">🌐</div>
+                                    <h5>Decentralization</h5>
+                                    <p>No single point of control</p>
+                                </div>
+                                <div class="vertex scalability">
+                                    <div class="vertex-icon">⚡</div>
+                                    <h5>Scalability</h5>
+                                    <p>High throughput & low cost</p>
+                                </div>
+                                <div class="center-text">Pick Two?</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>What is Layer 2?</h3>
+                    <p>Layer 2 refers to scaling solutions built on top of Layer 1 blockchains (like Ethereum). They process transactions off the main chain but periodically settle on Layer 1, combining the security of the base layer with improved performance.</p>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-visual">
+                        <div class="layer-comparison">
+                            <h4>Layer 1 vs Layer 2</h4>
+                            <div class="comparison-table">
+                                <div class="comparison-header">
+                                    <div></div>
+                                    <div>Layer 1 (Ethereum)</div>
+                                    <div>Layer 2 Solutions</div>
+                                </div>
+                                <div class="comparison-row">
+                                    <div class="metric">Transactions/sec</div>
+                                    <div class="value">15 TPS</div>
+                                    <div class="value improved">1,000-100,000 TPS</div>
+                                </div>
+                                <div class="comparison-row">
+                                    <div class="metric">Transaction Cost</div>
+                                    <div class="value">$5-50</div>
+                                    <div class="value improved">$0.01-1</div>
+                                </div>
+                                <div class="comparison-row">
+                                    <div class="metric">Confirmation Time</div>
+                                    <div class="value">12-15 seconds</div>
+                                    <div class="value improved">Instant</div>
+                                </div>
+                                <div class="comparison-row">
+                                    <div class="metric">Security</div>
+                                    <div class="value">Maximum</div>
+                                    <div class="value">Inherited from L1</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-text">
+                        <h2>Types of Layer 2 Solutions</h2>
+                        <p><strong>State Channels:</strong> Allow parties to transact off-chain and only settle the final state on-chain. Great for frequent transactions between known parties.</p>
+                        <p><strong>Sidechains:</strong> Separate blockchains that run parallel to the main chain with their own consensus mechanisms and security assumptions.</p>
+                        <p><strong>Rollups:</strong> Bundle hundreds of transactions into a single Layer 1 transaction, dramatically reducing costs while maintaining security.</p>
+                        <p><strong>Plasma:</strong> Create child chains that periodically commit to the main chain, enabling high throughput for specific use cases.</p>
+                    </div>
+                </div>
+
+                <div class="key-points">
+                    <h3>Rollup Technology Deep Dive</h3>
+                    <ul>
+                        <li><strong>Transaction Bundling:</strong> Rollups process hundreds of transactions off-chain and submit a single proof to Layer 1</li>
+                        <li><strong>Data Availability:</strong> Transaction data is posted to Layer 1, ensuring transparency and enabling withdrawals</li>
+                        <li><strong>Fraud Proofs vs Validity Proofs:</strong> Different mechanisms to ensure transaction validity</li>
+                        <li><strong>Fast Finality:</strong> Users get instant confirmation while maintaining Layer 1 security guarantees</li>
+                    </ul>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>Optimistic Rollups</h2>
+                        <p>Optimistic rollups assume transactions are valid by default and only run fraud proofs if someone challenges a transaction within a dispute period (typically 7 days).</p>
+                        <p><strong>How they work:</strong> A sequencer processes transactions off-chain and periodically submits transaction batches to Layer 1. Validators can challenge invalid transactions during the dispute window.</p>
+                        <p><strong>Advantages:</strong> EVM compatibility makes it easy to port existing Ethereum applications. Lower computational requirements than ZK rollups.</p>
+                        <p><strong>Trade-offs:</strong> Longer withdrawal times due to the dispute period. Potential for honest validators to be absent during challenges.</p>
+                    </div>
+                    <div class="content-visual">
+                        <div class="optimistic-demo">
+                            <h4>Optimistic Rollup Process</h4>
+                            <div class="rollup-flow">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Submit Transactions</h5>
+                                        <p>Users send transactions to sequencer</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Process Off-chain</h5>
+                                        <p>Sequencer executes transactions</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h5>Batch & Submit</h5>
+                                        <p>Bundle transactions to Layer 1</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">4</div>
+                                    <div class="step-content">
+                                        <h5>Challenge Period</h5>
+                                        <p>7-day window for fraud proofs</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>Popular Optimistic Rollups</h3>
+                    <p><strong>Arbitrum:</strong> Currently the largest Layer 2 by TVL, offers near-instant transactions with ~10,000x cost reduction. <strong>Optimism:</strong> Focuses on simplicity and EVM equivalence, with strong governance token economics. <strong>Polygon PoS:</strong> While technically a sidechain, offers similar benefits with high adoption.</p>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-visual">
+                        <div class="zk-demo">
+                            <h4>ZK Rollup Process</h4>
+                            <div class="zk-flow">
+                                <div class="zk-step">
+                                    <div class="zk-icon">📊</div>
+                                    <h5>Batch Transactions</h5>
+                                    <p>Collect transactions off-chain</p>
+                                </div>
+                                <div class="zk-step">
+                                    <div class="zk-icon">🔢</div>
+                                    <h5>Generate Proof</h5>
+                                    <p>Create validity proof with ZK-SNARK</p>
+                                </div>
+                                <div class="zk-step">
+                                    <div class="zk-icon">✅</div>
+                                    <h5>Verify & Finalize</h5>
+                                    <p>Layer 1 verifies proof instantly</p>
+                                </div>
+                            </div>
+                            <div class="zk-benefits">
+                                <div class="benefit">⚡ Instant finality</div>
+                                <div class="benefit">🔐 Cryptographic security</div>
+                                <div class="benefit">📉 No withdrawal delays</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-text">
+                        <h2>ZK Rollups (Zero-Knowledge)</h2>
+                        <p>ZK rollups use zero-knowledge proofs to mathematically prove that transactions are valid without revealing transaction details. This provides instant finality and strong privacy guarantees.</p>
+                        <p><strong>How they work:</strong> A prover generates a validity proof for a batch of transactions using cryptographic methods like ZK-SNARKs or ZK-STARKs. The Layer 1 contract verifies this proof and updates the state.</p>
+                        <p><strong>Advantages:</strong> Instant withdrawals, stronger security guarantees, and potential for privacy. No dispute periods needed since validity is proven mathematically.</p>
+                        <p><strong>Trade-offs:</strong> More complex to implement, higher computational requirements for proof generation, and currently limited EVM compatibility (though this is improving).</p>
+                    </div>
+                </div>
+
+                <div class="key-points">
+                    <h3>Popular ZK Rollup Solutions</h3>
+                    <ul>
+                        <li><strong>zkSync Era:</strong> EVM-compatible ZK rollup with native account abstraction</li>
+                        <li><strong>StarkNet:</strong> Uses STARK proofs, offers scalability and privacy features</li>
+                        <li><strong>Polygon zkEVM:</strong> Fully EVM-equivalent ZK rollup by Polygon</li>
+                        <li><strong>Scroll:</strong> EVM-compatible ZK rollup focusing on compatibility</li>
+                        <li><strong>Immutable X:</strong> Gaming-focused ZK rollup with zero gas fees for NFT trading</li>
+                    </ul>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>Layer 2 Ecosystem</h2>
+                        <p>The Layer 2 ecosystem has exploded with different solutions targeting various use cases, from general-purpose platforms to specialized gaming and NFT solutions.</p>
+                        <p><strong>Interoperability:</strong> Bridges allow assets to move between Layer 1 and Layer 2, and between different Layer 2 solutions. However, bridges introduce additional security considerations.</p>
+                        <p><strong>Application Migration:</strong> Many DeFi protocols now deploy on multiple Layer 2s to offer users cheaper alternatives to Ethereum mainnet.</p>
+                        <p><strong>Native Development:</strong> New applications are being built specifically for Layer 2 environments, taking advantage of their unique capabilities.</p>
+                    </div>
+                    <div class="content-visual">
+                        <div class="ecosystem-demo">
+                            <h4>Layer 2 Ecosystem Map</h4>
+                            <div class="ecosystem-layers">
+                                <div class="layer layer1">
+                                    <h5>Layer 1 (Ethereum)</h5>
+                                    <div class="layer-desc">Security & Settlement</div>
+                                </div>
+                                <div class="layer layer2">
+                                    <h5>Layer 2 Solutions</h5>
+                                    <div class="l2-grid">
+                                        <div class="l2-item">Arbitrum</div>
+                                        <div class="l2-item">Optimism</div>
+                                        <div class="l2-item">zkSync</div>
+                                        <div class="l2-item">Polygon</div>
+                                    </div>
+                                </div>
+                                <div class="layer applications">
+                                    <h5>Applications</h5>
+                                    <div class="app-grid">
+                                        <div class="app-item">DeFi</div>
+                                        <div class="app-item">Gaming</div>
+                                        <div class="app-item">NFTs</div>
+                                        <div class="app-item">DAOs</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>Choosing the Right Layer 2</h3>
+                    <p><strong>For DeFi:</strong> Consider liquidity, yield opportunities, and protocol availability. <strong>For Gaming:</strong> Look for low latency, specialized features, and gaming-focused infrastructure. <strong>For NFTs:</strong> Evaluate marketplace support, creator tools, and community adoption. <strong>For Development:</strong> Consider EVM compatibility, developer tools, and documentation quality.</p>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-visual">
+                        <div class="future-demo">
+                            <h4>Future Scaling Roadmap</h4>
+                            <div class="roadmap">
+                                <div class="roadmap-item current">
+                                    <div class="timeline-dot"></div>
+                                    <h5>2024: Current State</h5>
+                                    <p>Multiple rollups, improving UX</p>
+                                </div>
+                                <div class="roadmap-item">
+                                    <div class="timeline-dot"></div>
+                                    <h5>2025: Optimization</h5>
+                                    <p>Better interoperability, lower costs</p>
+                                </div>
+                                <div class="roadmap-item">
+                                    <div class="timeline-dot"></div>
+                                    <h5>2026+: Maturation</h5>
+                                    <p>Seamless multi-chain experience</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-text">
+                        <h2>The Future of Layer 2</h2>
+                        <p>Layer 2 solutions continue to evolve rapidly, with new innovations emerging regularly to address current limitations and unlock new possibilities.</p>
+                        <p><strong>Multi-rollup future:</strong> Rather than one dominant Layer 2, we're moving toward a multi-rollup ecosystem where different chains specialize in different use cases.</p>
+                        <p><strong>Interoperability improvements:</strong> Better bridging solutions and cross-chain infrastructure will make moving between Layer 2s seamless for users.</p>
+                        <p><strong>Shared sequencing:</strong> New approaches to sequencing could improve decentralization and reduce MEV across multiple rollups.</p>
+                        <p><strong>Application-specific rollups:</strong> Custom rollups designed for specific applications or industries, optimized for particular use cases.</p>
+                    </div>
+                </div>
+
+                <div class="key-points">
+                    <h3>Layer 2 Benefits Summary</h3>
+                    <ul>
+                        <li><strong>Scalability:</strong> 100-10,000x improvement in transaction throughput</li>
+                        <li><strong>Cost reduction:</strong> Transaction fees reduced by 10-100x</li>
+                        <li><strong>User experience:</strong> Near-instant transaction confirmation</li>
+                        <li><strong>Innovation enablement:</strong> New application types become economically viable</li>
+                        <li><strong>Maintained security:</strong> Inherit security from Layer 1 blockchain</li>
+                        <li><strong>Developer familiarity:</strong> Many Layer 2s are EVM-compatible</li>
+                    </ul>
+                </div>
+
+                <div class="quiz-section">
+                    <h2>Test Your Knowledge</h2>
+                    <p>Ready to test what you've learned about Layer 2 scaling solutions?</p>
+                    <div id="quiz-container">
+                        <button class="btn btn-primary" onclick="startLayer2Quiz()">Start Quiz</button>
+                    </div>
+                </div>
+
+                <div class="navigation-buttons">
+                    <a href="defi.html" class="btn btn-secondary">← Previous: DeFi</a>
+                    <a href="index.html" class="btn btn-primary">Back to Home →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-cube"></i>
+                    <span>Ethereum University</span>
+                </div>
+                <p>&copy; 2024 Ethereum University. Built for educational purposes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Layer 2 quiz questions
+        const layer2Questions = [
+            {
+                question: "What is the blockchain trilemma?",
+                options: [
+                    "The difficulty of creating three different blockchains",
+                    "The challenge of optimizing decentralization, security, and scalability simultaneously",
+                    "The problem of having only three consensus mechanisms",
+                    "The limitation of supporting only three cryptocurrencies"
+                ],
+                correct: 1
+            },
+            {
+                question: "What is the main difference between Optimistic and ZK rollups?",
+                options: [
+                    "Optimistic rollups are faster",
+                    "ZK rollups are cheaper",
+                    "Optimistic rollups assume validity while ZK rollups prove it",
+                    "ZK rollups work only for privacy applications"
+                ],
+                correct: 2
+            },
+            {
+                question: "Why do Optimistic rollups have withdrawal delays?",
+                options: [
+                    "To save on gas costs",
+                    "To allow time for fraud proofs to be submitted",
+                    "To synchronize with Layer 1",
+                    "To process more transactions"
+                ],
+                correct: 1
+            },
+            {
+                question: "What advantage do ZK rollups have over Optimistic rollups?",
+                options: [
+                    "Lower computational requirements",
+                    "Better EVM compatibility",
+                    "Instant finality without withdrawal delays",
+                    "Easier to implement"
+                ],
+                correct: 2
+            }
+        ];
+
+        function startLayer2Quiz() {
+            window.quiz = new Quiz(layer2Questions);
+            document.getElementById('quiz-container').innerHTML = quiz.renderQuestion();
+        }
+
+        // Add progress tracking
+        document.addEventListener('DOMContentLoaded', () => {
+            const progress = progressTracker.getModuleProgress('layer2');
+            if (progress > 0) {
+                const progressHTML = createProgressBar(progress);
+                document.querySelector('.page-subtitle').insertAdjacentHTML('afterend', progressHTML);
+            }
+        });
+    </script>
+</body>
+</html>

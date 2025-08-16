@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAOs (Decentralized Autonomous Organizations) - Ethereum University</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-cube"></i>
+                <span>Ethereum University</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="blockchain.html" class="nav-link">Blockchain</a></li>
+                <li><a href="nft.html" class="nav-link">NFTs</a></li>
+                <li><a href="dao.html" class="nav-link active">DAOs</a></li>
+                <li><a href="defi.html" class="nav-link">DeFi</a></li>
+                <li><a href="layer2.html" class="nav-link">Layer 2</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">DAOs (Decentralized Autonomous Organizations)</h1>
+                <p class="page-subtitle">Community governance and decentralized decision-making</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>What is a DAO?</h2>
+                        <p>A DAO (Decentralized Autonomous Organization) is an organization that operates through smart contracts on a blockchain, with governance decisions made collectively by token holders rather than by traditional management structures.</p>
+                        <p>Think of a DAO as a company where instead of having a CEO and board of directors, decisions are made democratically by all members who hold governance tokens. The rules and decision-making processes are encoded in smart contracts, making them transparent and tamper-proof.</p>
+                        <p>DAOs represent a new paradigm for organizing people and resources around common goals without traditional hierarchical structures.</p>
+                    </div>
+                    <div class="content-visual">
+                        <div class="governance-demo">
+                            <h4>Traditional vs DAO Governance</h4>
+                            <div class="governance-comparison">
+                                <div class="traditional-side">
+                                    <h5>Traditional Organization</h5>
+                                    <div class="hierarchy">
+                                        <div class="level ceo">CEO</div>
+                                        <div class="level management">Management</div>
+                                        <div class="level employees">Employees</div>
+                                    </div>
+                                    <p>Top-down decision making</p>
+                                </div>
+                                <div class="dao-side">
+                                    <h5>DAO Organization</h5>
+                                    <div class="network">
+                                        <div class="node">🗳️</div>
+                                        <div class="node">🗳️</div>
+                                        <div class="node">🗳️</div>
+                                        <div class="node">🗳️</div>
+                                        <div class="node">🗳️</div>
+                                        <div class="node">🗳️</div>
+                                    </div>
+                                    <p>Decentralized voting</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>Key Principles of DAOs</h3>
+                    <p><strong>Transparency:</strong> All governance proposals, votes, and treasury transactions are visible on the blockchain. <strong>Token-based governance:</strong> Voting power is typically proportional to token holdings. <strong>Smart contract automation:</strong> Approved proposals can execute automatically without human intervention.</p>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-visual">
+                        <div class="voting-demo">
+                            <h4>DAO Voting Process</h4>
+                            <div class="voting-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Proposal Creation</h5>
+                                        <p>Community member creates proposal</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Discussion Period</h5>
+                                        <p>Community discusses pros and cons</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h5>Voting Period</h5>
+                                        <p>Token holders cast their votes</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">4</div>
+                                    <div class="step-content">
+                                        <h5>Execution</h5>
+                                        <p>If passed, proposal executes automatically</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-text">
+                        <h2>DAO Governance Models</h2>
+                        <p><strong>Token-weighted voting:</strong> The most common model where voting power is proportional to the number of governance tokens held. This ensures that those with more stake in the project have more say in its direction.</p>
+                        <p><strong>Quadratic voting:</strong> A system where the cost of additional votes increases quadratically, preventing wealthy participants from dominating decisions while still allowing for preference intensity.</p>
+                        <p><strong>Delegation:</strong> Token holders can delegate their voting power to trusted community members who actively participate in governance, similar to representative democracy.</p>
+                        <p><strong>Multi-sig governance:</strong> Important decisions require approval from multiple trusted parties, providing additional security for critical operations.</p>
+                    </div>
+                </div>
+
+                <div class="key-points">
+                    <h3>Popular DAO Platforms and Tools</h3>
+                    <ul>
+                        <li><strong>Snapshot:</strong> Off-chain voting platform that's gas-free and supports various voting strategies</li>
+                        <li><strong>Governor Bravo:</strong> On-chain governance framework used by protocols like Compound and Uniswap</li>
+                        <li><strong>Aragon:</strong> Complete DAO framework providing templates and tools for DAO creation</li>
+                        <li><strong>DAOstack:</strong> Governance protocols for decentralized organizations</li>
+                        <li><strong>Moloch:</strong> Minimalist DAO framework focused on funding and grants</li>
+                        <li><strong>Colony:</strong> Platform for creating and managing decentralized teams</li>
+                    </ul>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>Treasury Management</h2>
+                        <p>DAOs typically control substantial treasuries filled with cryptocurrencies, tokens, and other digital assets. Treasury management is one of the most critical aspects of DAO governance.</p>
+                        <p><strong>Funding sources:</strong> DAOs receive funds through token sales, protocol revenues, grants, or member contributions. Popular protocols often generate significant revenue that flows into the DAO treasury.</p>
+                        <p><strong>Allocation strategies:</strong> Treasuries fund development, marketing, partnerships, grants to community projects, and operational expenses. Decisions about fund allocation are made through governance proposals.</p>
+                        <p><strong>Risk management:</strong> Many DAOs diversify their treasuries beyond their native tokens to reduce risk and ensure long-term sustainability.</p>
+                    </div>
+                    <div class="content-visual">
+                        <div class="treasury-demo">
+                            <h4>DAO Treasury Example</h4>
+                            <div class="treasury-breakdown">
+                                <div class="asset-item">
+                                    <div class="asset-icon">🪙</div>
+                                    <div class="asset-info">
+                                        <h5>Native Tokens</h5>
+                                        <p>45% - Protocol governance tokens</p>
+                                    </div>
+                                </div>
+                                <div class="asset-item">
+                                    <div class="asset-icon">💰</div>
+                                    <div class="asset-info">
+                                        <h5>Stablecoins</h5>
+                                        <p>30% - USDC, DAI for stability</p>
+                                    </div>
+                                </div>
+                                <div class="asset-item">
+                                    <div class="asset-icon">💎</div>
+                                    <div class="asset-info">
+                                        <h5>ETH & BTC</h5>
+                                        <p>20% - Blue chip crypto assets</p>
+                                    </div>
+                                </div>
+                                <div class="asset-item">
+                                    <div class="asset-icon">🎨</div>
+                                    <div class="asset-info">
+                                        <h5>NFTs & Others</h5>
+                                        <p>5% - Collectibles and partnerships</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>Real-World DAO Success Stories</h3>
+                    <p><strong>MakerDAO:</strong> Manages the DAI stablecoin with over $8B in total value locked. <strong>Uniswap DAO:</strong> Governs the largest decentralized exchange with a treasury worth hundreds of millions. <strong>Gitcoin DAO:</strong> Funds public goods in the Ethereum ecosystem through quadratic funding rounds.</p>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-visual">
+                        <div class="dao-types-demo">
+                            <h4>Types of DAOs</h4>
+                            <div class="dao-types-grid">
+                                <div class="dao-type">
+                                    <i class="fas fa-exchange-alt"></i>
+                                    <h5>Protocol DAOs</h5>
+                                    <p>Govern DeFi protocols and their parameters</p>
+                                </div>
+                                <div class="dao-type">
+                                    <i class="fas fa-hand-holding-usd"></i>
+                                    <h5>Investment DAOs</h5>
+                                    <p>Pool funds to invest in projects collectively</p>
+                                </div>
+                                <div class="dao-type">
+                                    <i class="fas fa-users"></i>
+                                    <h5>Social DAOs</h5>
+                                    <p>Communities organized around shared interests</p>
+                                </div>
+                                <div class="dao-type">
+                                    <i class="fas fa-hands-helping"></i>
+                                    <h5>Grant DAOs</h5>
+                                    <p>Fund public goods and ecosystem development</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-text">
+                        <h2>Types of DAOs</h2>
+                        <p><strong>Protocol DAOs:</strong> These govern decentralized protocols like Uniswap, Compound, or Aave. They make decisions about protocol upgrades, parameter changes, and treasury allocation.</p>
+                        <p><strong>Investment DAOs:</strong> Groups that pool capital to invest in early-stage projects, NFTs, or other opportunities. Examples include FlamingoDAO and MetaCartel Ventures.</p>
+                        <p><strong>Social DAOs:</strong> Communities formed around shared interests, values, or goals. They might be organized around content creation, gaming, or professional networking.</p>
+                        <p><strong>Service DAOs:</strong> Provide services to other DAOs or the broader ecosystem, such as development, marketing, or legal services.</p>
+                    </div>
+                </div>
+
+                <div class="key-points">
+                    <h3>Challenges and Limitations</h3>
+                    <ul>
+                        <li><strong>Voter apathy:</strong> Many token holders don't actively participate in governance</li>
+                        <li><strong>Plutocracy risks:</strong> Wealthy participants can dominate decision-making</li>
+                        <li><strong>Coordination challenges:</strong> Reaching consensus can be slow and difficult</li>
+                        <li><strong>Legal uncertainty:</strong> Regulatory frameworks for DAOs are still evolving</li>
+                        <li><strong>Smart contract risks:</strong> Bugs or exploits can affect governance mechanisms</li>
+                        <li><strong>Information asymmetry:</strong> Not all participants have equal access to information</li>
+                    </ul>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>The Future of DAOs</h2>
+                        <p>DAOs represent an experiment in new forms of human coordination and organization. As the technology matures and legal frameworks develop, we're likely to see DAOs evolve in several directions.</p>
+                        <p><strong>Hybrid models:</strong> Combining on-chain governance with traditional legal structures to operate in the real world while maintaining decentralized decision-making.</p>
+                        <p><strong>Improved governance:</strong> New voting mechanisms, better delegation systems, and tools to increase participation and reduce plutocracy.</p>
+                        <p><strong>Cross-chain governance:</strong> DAOs operating across multiple blockchains with unified governance systems.</p>
+                        <p><strong>Real-world impact:</strong> DAOs moving beyond digital-native activities to coordinate physical world activities and resources.</p>
+                    </div>
+                    <div class="content-visual">
+                        <div class="future-demo">
+                            <h4>DAO Evolution</h4>
+                            <div class="evolution-timeline">
+                                <div class="evolution-stage">
+                                    <div class="stage-year">2016-2019</div>
+                                    <h5>Early Experiments</h5>
+                                    <p>The DAO, MakerDAO foundations</p>
+                                </div>
+                                <div class="evolution-stage">
+                                    <div class="stage-year">2020-2022</div>
+                                    <h5>DeFi Governance</h5>
+                                    <p>Protocol DAOs emerge and mature</p>
+                                </div>
+                                <div class="evolution-stage">
+                                    <div class="stage-year">2023+</div>
+                                    <h5>Mainstream Adoption</h5>
+                                    <p>Legal frameworks and hybrid models</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quiz-section">
+                    <h2>Test Your Knowledge</h2>
+                    <p>Ready to test what you've learned about DAOs?</p>
+                    <div id="quiz-container">
+                        <button class="btn btn-primary" onclick="startDAOQuiz()">Start Quiz</button>
+                    </div>
+                </div>
+
+                <div class="navigation-buttons">
+                    <a href="nft.html" class="btn btn-secondary">← Previous: NFTs</a>
+                    <a href="defi.html" class="btn btn-primary">Next: DeFi →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-cube"></i>
+                    <span>Ethereum University</span>
+                </div>
+                <p>&copy; 2024 Ethereum University. Built for educational purposes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // DAO quiz questions
+        const daoQuestions = [
+            {
+                question: "What is the primary advantage of DAO governance over traditional corporate governance?",
+                options: [
+                    "It's faster and more efficient",
+                    "It's transparent and decentralized",
+                    "It requires less technical knowledge",
+                    "It's cheaper to implement"
+                ],
+                correct: 1
+            },
+            {
+                question: "In most DAOs, voting power is determined by:",
+                options: [
+                    "One person, one vote",
+                    "Length of community membership",
+                    "Number of governance tokens held",
+                    "Technical expertise"
+                ],
+                correct: 2
+            },
+            {
+                question: "What is a major challenge facing DAOs today?",
+                options: [
+                    "Lack of transparency",
+                    "Voter apathy and low participation",
+                    "Too much centralization",
+                    "Inability to hold digital assets"
+                ],
+                correct: 1
+            },
+            {
+                question: "Which type of DAO focuses on funding ecosystem development?",
+                options: [
+                    "Protocol DAOs",
+                    "Investment DAOs",
+                    "Grant DAOs",
+                    "Social DAOs"
+                ],
+                correct: 2
+            }
+        ];
+
+        function startDAOQuiz() {
+            window.quiz = new Quiz(daoQuestions);
+            document.getElementById('quiz-container').innerHTML = quiz.renderQuestion();
+        }
+
+        // Add progress tracking
+        document.addEventListener('DOMContentLoaded', () => {
+            const progress = progressTracker.getModuleProgress('dao');
+            if (progress > 0) {
+                const progressHTML = createProgressBar(progress);
+                document.querySelector('.page-subtitle').insertAdjacentHTML('afterend', progressHTML);
+            }
+        });
+    </script>
+</body>
+</html>

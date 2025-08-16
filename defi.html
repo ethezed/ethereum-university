@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeFi (Decentralized Finance) - Ethereum University</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-cube"></i>
+                <span>Ethereum University</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="blockchain.html" class="nav-link">Blockchain</a></li>
+                <li><a href="nft.html" class="nav-link">NFTs</a></li>
+                <li><a href="dao.html" class="nav-link">DAOs</a></li>
+                <li><a href="defi.html" class="nav-link active">DeFi</a></li>
+                <li><a href="layer2.html" class="nav-link">Layer 2</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">DeFi (Decentralized Finance)</h1>
+                <p class="page-subtitle">Rebuilding the financial system with open, permissionless protocols</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>What is DeFi?</h2>
+                        <p>DeFi (Decentralized Finance) refers to a collection of financial applications built on blockchain networks that operate without traditional intermediaries like banks, brokers, or exchanges.</p>
+                        <p>Instead of relying on centralized institutions, DeFi uses smart contracts to create financial services that are open, transparent, and accessible to anyone with an internet connection. This includes lending, borrowing, trading, insurance, and many other financial primitives.</p>
+                        <p>DeFi represents a paradigm shift from "ask permission" (traditional finance) to "don't ask permission" (decentralized finance), where code is law and anyone can participate.</p>
+                    </div>
+                    <div class="content-visual">
+                        <div class="defi-comparison">
+                            <h4>Traditional Finance vs DeFi</h4>
+                            <div class="comparison-grid">
+                                <div class="traditional-finance">
+                                    <h5>Traditional Finance</h5>
+                                    <div class="feature-list">
+                                        <div class="feature">🏦 Banks & Institutions</div>
+                                        <div class="feature">📋 KYC/AML Requirements</div>
+                                        <div class="feature">🕐 Business Hours</div>
+                                        <div class="feature">🌍 Geographic Restrictions</div>
+                                        <div class="feature">💰 High Fees</div>
+                                    </div>
+                                </div>
+                                <div class="defi-finance">
+                                    <h5>Decentralized Finance</h5>
+                                    <div class="feature-list">
+                                        <div class="feature">🤖 Smart Contracts</div>
+                                        <div class="feature">🔓 Permissionless Access</div>
+                                        <div class="feature">⏰ 24/7 Operations</div>
+                                        <div class="feature">🌐 Global Accessibility</div>
+                                        <div class="feature">💸 Lower Fees</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>The DeFi Stack</h3>
+                    <p>DeFi is built in layers: <strong>Base Layer:</strong> Blockchain networks like Ethereum. <strong>Protocol Layer:</strong> Smart contracts providing financial services. <strong>Application Layer:</strong> User-friendly interfaces and aggregators. <strong>Aggregation Layer:</strong> Tools that combine multiple protocols for better user experience.</p>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-visual">
+                        <div class="amm-demo">
+                            <h4>Automated Market Maker (AMM)</h4>
+                            <div class="liquidity-pool">
+                                <h5>Liquidity Pool: ETH/USDC</h5>
+                                <div class="pool-visual">
+                                    <div class="token-side">
+                                        <div class="token">ETH</div>
+                                        <div class="amount">1,000</div>
+                                    </div>
+                                    <div class="pool-center">
+                                        <div class="pool-circle">LP</div>
+                                        <div class="formula">x * y = k</div>
+                                    </div>
+                                    <div class="token-side">
+                                        <div class="token">USDC</div>
+                                        <div class="amount">3,000,000</div>
+                                    </div>
+                                </div>
+                                <div class="price">1 ETH = $3,000</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-text">
+                        <h2>Automated Market Makers (AMMs)</h2>
+                        <p>AMMs are the backbone of decentralized trading. Instead of traditional order books, AMMs use liquidity pools and mathematical formulas to determine prices and facilitate trades.</p>
+                        <p><strong>Liquidity Pools:</strong> Users deposit pairs of tokens into smart contracts, creating pools that others can trade against. Liquidity providers earn fees from trades proportional to their contribution.</p>
+                        <p><strong>Constant Product Formula:</strong> Most AMMs use the formula x * y = k, where x and y are token quantities and k is constant. When someone trades, the ratio changes to maintain the constant.</p>
+                        <p><strong>Slippage:</strong> Large trades move the price significantly. AMMs naturally discourage large trades through higher slippage, maintaining price stability.</p>
+                    </div>
+                </div>
+
+                <div class="key-points">
+                    <h3>Major DeFi Protocols</h3>
+                    <ul>
+                        <li><strong>Uniswap:</strong> Largest decentralized exchange using AMM model</li>
+                        <li><strong>Aave:</strong> Lending and borrowing protocol with innovative features like flash loans</li>
+                        <li><strong>Compound:</strong> Algorithmic money market protocol for lending and borrowing</li>
+                        <li><strong>MakerDAO:</strong> Decentralized stablecoin (DAI) backed by crypto collateral</li>
+                        <li><strong>Curve:</strong> AMM optimized for stablecoin and similar asset swaps</li>
+                        <li><strong>Yearn Finance:</strong> Yield optimization and vault strategies</li>
+                    </ul>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>Lending and Borrowing</h2>
+                        <p>DeFi lending protocols allow users to earn interest by supplying assets to liquidity pools, while borrowers can take loans against their crypto collateral without credit checks or paperwork.</p>
+                        <p><strong>Overcollateralization:</strong> Most DeFi loans require borrowers to deposit more value than they borrow (typically 150-200% collateral ratio) to account for crypto volatility.</p>
+                        <p><strong>Liquidation:</strong> If collateral value falls below the required threshold, the protocol automatically liquidates positions to protect lenders.</p>
+                        <p><strong>Flash Loans:</strong> Unique to DeFi - uncollateralized loans that must be repaid within the same transaction, enabling complex arbitrage and liquidation strategies.</p>
+                    </div>
+                    <div class="content-visual">
+                        <div class="lending-demo">
+                            <h4>DeFi Lending Example</h4>
+                            <div class="lending-flow">
+                                <div class="step">
+                                    <div class="step-icon">💰</div>
+                                    <h5>Deposit Collateral</h5>
+                                    <p>User deposits $15,000 in ETH</p>
+                                </div>
+                                <div class="arrow">→</div>
+                                <div class="step">
+                                    <div class="step-icon">🏦</div>
+                                    <h5>Borrow</h5>
+                                    <p>Can borrow up to $10,000 in USDC (66% LTV)</p>
+                                </div>
+                                <div class="arrow">→</div>
+                                <div class="step">
+                                    <div class="step-icon">📊</div>
+                                    <h5>Monitor</h5>
+                                    <p>Health factor must stay above 1.0</p>
+                                </div>
+                            </div>
+                            <div class="health-indicator">
+                                <div class="health-bar">
+                                    <div class="health-fill safe" style="width: 75%"></div>
+                                </div>
+                                <span>Health Factor: 1.5 (Safe)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>Yield Farming and Liquidity Mining</h3>
+                    <p><strong>Yield Farming:</strong> Strategically moving funds between different DeFi protocols to maximize returns. <strong>Liquidity Mining:</strong> Protocols reward users with tokens for providing liquidity. <strong>Composability:</strong> DeFi protocols can be combined like "money legos" to create complex strategies.</p>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-visual">
+                        <div class="yield-demo">
+                            <h4>Yield Farming Strategy</h4>
+                            <div class="strategy-flow">
+                                <div class="strategy-step">
+                                    <div class="protocol">Uniswap</div>
+                                    <div class="action">Provide ETH/USDC liquidity</div>
+                                    <div class="reward">Earn trading fees + UNI tokens</div>
+                                </div>
+                                <div class="strategy-arrow">↓</div>
+                                <div class="strategy-step">
+                                    <div class="protocol">Compound</div>
+                                    <div class="action">Stake LP tokens as collateral</div>
+                                    <div class="reward">Earn COMP tokens</div>
+                                </div>
+                                <div class="strategy-arrow">↓</div>
+                                <div class="strategy-step">
+                                    <div class="protocol">Yearn</div>
+                                    <div class="action">Optimize across protocols</div>
+                                    <div class="reward">Automated best yields</div>
+                                </div>
+                            </div>
+                            <div class="total-apy">
+                                <strong>Total APY: ~25%</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-text">
+                        <h2>Advanced DeFi Strategies</h2>
+                        <p><strong>Yield Farming:</strong> Users move their funds between different protocols to chase the highest returns, often involving multiple steps and protocols to maximize yield.</p>
+                        <p><strong>Liquidity Mining:</strong> Many protocols incentivize early adoption by distributing governance tokens to users who provide liquidity or use the protocol.</p>
+                        <p><strong>Vault Strategies:</strong> Platforms like Yearn Finance automate complex yield farming strategies, automatically reallocating funds to maintain optimal returns.</p>
+                        <p><strong>Leverage Farming:</strong> Using borrowed funds to increase exposure to yield farming opportunities, amplifying both potential returns and risks.</p>
+                    </div>
+                </div>
+
+                <div class="key-points">
+                    <h3>DeFi Risks and Considerations</h3>
+                    <ul>
+                        <li><strong>Smart Contract Risk:</strong> Bugs or exploits in code can lead to loss of funds</li>
+                        <li><strong>Impermanent Loss:</strong> Providing liquidity can result in losses compared to holding tokens</li>
+                        <li><strong>Liquidation Risk:</strong> Leveraged positions can be liquidated during market volatility</li>
+                        <li><strong>Regulatory Risk:</strong> Evolving regulations may impact DeFi protocols and users</li>
+                        <li><strong>Oracle Risk:</strong> Price feed manipulation can affect lending protocols</li>
+                        <li><strong>Governance Risk:</strong> Token holders could vote for changes that negatively affect users</li>
+                    </ul>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>Stablecoins in DeFi</h2>
+                        <p>Stablecoins are crucial to DeFi, providing price stability in a volatile crypto environment. They serve as the "dollar" of DeFi ecosystems.</p>
+                        <p><strong>Centralized Stablecoins:</strong> USDC and USDT are backed by traditional assets held by centralized entities. They offer stability but introduce counterparty risk.</p>
+                        <p><strong>Decentralized Stablecoins:</strong> DAI and other crypto-backed stablecoins maintain their peg through overcollateralization and algorithmic mechanisms.</p>
+                        <p><strong>Algorithmic Stablecoins:</strong> These attempt to maintain stability through algorithmic supply adjustments, though many have faced challenges maintaining their pegs.</p>
+                    </div>
+                    <div class="content-visual">
+                        <div class="stablecoin-demo">
+                            <h4>Stablecoin Types</h4>
+                            <div class="stablecoin-types">
+                                <div class="stablecoin-type">
+                                    <div class="type-icon">🏦</div>
+                                    <h5>Fiat-Backed</h5>
+                                    <div class="examples">USDC, USDT</div>
+                                    <div class="backing">1:1 USD reserves</div>
+                                </div>
+                                <div class="stablecoin-type">
+                                    <div class="type-icon">💎</div>
+                                    <h5>Crypto-Backed</h5>
+                                    <div class="examples">DAI, sUSD</div>
+                                    <div class="backing">Overcollateralized</div>
+                                </div>
+                                <div class="stablecoin-type">
+                                    <div class="type-icon">🤖</div>
+                                    <h5>Algorithmic</h5>
+                                    <div class="examples">FRAX, UST*</div>
+                                    <div class="backing">Supply mechanics</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>The Future of DeFi</h3>
+                    <p>DeFi continues to evolve with innovations like <strong>Cross-chain protocols</strong> enabling multi-blockchain operations, <strong>Real-world assets</strong> being tokenized and brought on-chain, and <strong>Institutional adoption</strong> bringing traditional finance into DeFi through compliant protocols.</p>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-visual">
+                        <div class="defi-metrics">
+                            <h4>DeFi Growth Metrics</h4>
+                            <div class="metrics-grid">
+                                <div class="metric">
+                                    <div class="metric-value">$200B+</div>
+                                    <div class="metric-label">Total Value Locked</div>
+                                </div>
+                                <div class="metric">
+                                    <div class="metric-value">3000+</div>
+                                    <div class="metric-label">Active Protocols</div>
+                                </div>
+                                <div class="metric">
+                                    <div class="metric-value">5M+</div>
+                                    <div class="metric-label">Unique Users</div>
+                                </div>
+                                <div class="metric">
+                                    <div class="metric-value">$1T+</div>
+                                    <div class="metric-label">Cumulative Volume</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-text">
+                        <h2>DeFi Impact and Adoption</h2>
+                        <p>DeFi has grown from a niche experiment to a significant financial ecosystem, with over $200 billion in total value locked across thousands of protocols.</p>
+                        <p><strong>Financial Inclusion:</strong> DeFi provides financial services to anyone with internet access, regardless of geographic location or traditional banking relationships.</p>
+                        <p><strong>Innovation Speed:</strong> The permissionless nature of DeFi enables rapid innovation, with new financial products launching continuously.</p>
+                        <p><strong>Transparency:</strong> All transactions and protocol mechanics are visible on-chain, creating unprecedented transparency in financial services.</p>
+                        <p><strong>Composability:</strong> DeFi protocols can be combined in unlimited ways, creating complex financial products that would be impossible in traditional finance.</p>
+                    </div>
+                </div>
+
+                <div class="quiz-section">
+                    <h2>Test Your Knowledge</h2>
+                    <p>Ready to test what you've learned about DeFi?</p>
+                    <div id="quiz-container">
+                        <button class="btn btn-primary" onclick="startDeFiQuiz()">Start Quiz</button>
+                    </div>
+                </div>
+
+                <div class="navigation-buttons">
+                    <a href="dao.html" class="btn btn-secondary">← Previous: DAOs</a>
+                    <a href="layer2.html" class="btn btn-primary">Next: Layer 2 →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-cube"></i>
+                    <span>Ethereum University</span>
+                </div>
+                <p>&copy; 2024 Ethereum University. Built for educational purposes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // DeFi quiz questions
+        const defiQuestions = [
+            {
+                question: "What is the main advantage of DeFi over traditional finance?",
+                options: [
+                    "Higher interest rates guaranteed",
+                    "Permissionless access and transparency",
+                    "Government backing and insurance",
+                    "No risk of losing money"
+                ],
+                correct: 1
+            },
+            {
+                question: "In an AMM, what determines the price of tokens?",
+                options: [
+                    "Central authority sets the price",
+                    "Supply and demand in order books",
+                    "Mathematical formula based on pool ratios",
+                    "Random price generation"
+                ],
+                correct: 2
+            },
+            {
+                question: "What is a flash loan?",
+                options: [
+                    "A very fast approval process for loans",
+                    "An uncollateralized loan that must be repaid in the same transaction",
+                    "A loan with flashing interest rates",
+                    "A loan that can be repaid instantly"
+                ],
+                correct: 1
+            },
+            {
+                question: "Why do DeFi lending protocols require overcollateralization?",
+                options: [
+                    "To generate more profit",
+                    "To comply with regulations",
+                    "To protect against cryptocurrency price volatility",
+                    "To make the system more complex"
+                ],
+                correct: 2
+            }
+        ];
+
+        function startDeFiQuiz() {
+            window.quiz = new Quiz(defiQuestions);
+            document.getElementById('quiz-container').innerHTML = quiz.renderQuestion();
+        }
+
+        // Add progress tracking
+        document.addEventListener('DOMContentLoaded', () => {
+            const progress = progressTracker.getModuleProgress('defi');
+            if (progress > 0) {
+                const progressHTML = createProgressBar(progress);
+                document.querySelector('.page-subtitle').insertAdjacentHTML('afterend', progressHTML);
+            }
+        });
+    </script>
+</body>
+</html>

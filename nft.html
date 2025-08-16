@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFTs (Non-Fungible Tokens) - Ethereum University</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-cube"></i>
+                <span>Ethereum University</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="blockchain.html" class="nav-link">Blockchain</a></li>
+                <li><a href="nft.html" class="nav-link active">NFTs</a></li>
+                <li><a href="dao.html" class="nav-link">DAOs</a></li>
+                <li><a href="defi.html" class="nav-link">DeFi</a></li>
+                <li><a href="layer2.html" class="nav-link">Layer 2</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">NFTs (Non-Fungible Tokens)</h1>
+                <p class="page-subtitle">Understanding digital ownership and unique digital assets</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>What Makes NFTs Unique?</h2>
+                        <p>NFT stands for Non-Fungible Token. Unlike cryptocurrencies such as Bitcoin or Ethereum (which are fungible - meaning each unit is identical and interchangeable), NFTs are unique digital assets that cannot be replicated or replaced.</p>
+                        <p>Think of fungibility like this: one dollar bill is equivalent to any other dollar bill. But NFTs are like rare trading cards - each one has unique properties that make it different from all others, even within the same collection.</p>
+                        <p>NFTs provide a way to prove ownership and authenticity of digital items on the blockchain, creating scarcity in the digital world.</p>
+                    </div>
+                    <div class="content-visual">
+                        <div class="fungibility-demo">
+                            <h4>Fungible vs Non-Fungible</h4>
+                            <div class="comparison">
+                                <div class="fungible-side">
+                                    <h5>Fungible (Cryptocurrency)</h5>
+                                    <div class="token-grid">
+                                        <div class="token fungible">1 ETH</div>
+                                        <div class="equals">=</div>
+                                        <div class="token fungible">1 ETH</div>
+                                    </div>
+                                    <p>Identical & Interchangeable</p>
+                                </div>
+                                <div class="nft-side">
+                                    <h5>Non-Fungible (NFTs)</h5>
+                                    <div class="token-grid">
+                                        <div class="token nft">🎨 #001</div>
+                                        <div class="not-equals">≠</div>
+                                        <div class="token nft">🎨 #002</div>
+                                    </div>
+                                    <p>Unique & Individual</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>Digital Ownership Revolution</h3>
+                    <p>Before NFTs, proving ownership of digital items was nearly impossible. You could copy a digital image infinitely with no way to distinguish the "original." NFTs solve this by creating a blockchain-verified certificate of ownership that cannot be duplicated.</p>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-visual">
+                        <div class="standards-demo">
+                            <h4>NFT Token Standards</h4>
+                            <div class="standards-grid">
+                                <div class="standard-item">
+                                    <div class="standard-icon">
+                                        <i class="fas fa-certificate"></i>
+                                    </div>
+                                    <h5>ERC-721</h5>
+                                    <p>Standard for unique tokens</p>
+                                    <ul>
+                                        <li>Each token has unique ID</li>
+                                        <li>One owner per token</li>
+                                        <li>Most common for art & collectibles</li>
+                                    </ul>
+                                </div>
+                                <div class="standard-item">
+                                    <div class="standard-icon">
+                                        <i class="fas fa-layer-group"></i>
+                                    </div>
+                                    <h5>ERC-1155</h5>
+                                    <p>Multi-token standard</p>
+                                    <ul>
+                                        <li>Batch operations</li>
+                                        <li>Semi-fungible tokens</li>
+                                        <li>Gas efficient</li>
+                                        <li>Popular for gaming</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-text">
+                        <h2>NFT Standards: ERC-721 vs ERC-1155</h2>
+                        <p><strong>ERC-721</strong> is the original NFT standard. Each token is completely unique with its own contract address and token ID. This is perfect for one-of-a-kind items like digital art, domain names, or virtual real estate.</p>
+                        <p><strong>ERC-1155</strong> is a more flexible standard that can handle both fungible and non-fungible tokens in a single contract. It's more gas-efficient for large collections and enables features like batch transfers.</p>
+                        <p>ERC-1155 is particularly popular in gaming, where you might have unique character NFTs alongside fungible in-game currency or resources.</p>
+                    </div>
+                </div>
+
+                <div class="key-points">
+                    <h3>Popular NFT Marketplaces</h3>
+                    <ul>
+                        <li><strong>OpenSea:</strong> The largest NFT marketplace supporting multiple blockchains</li>
+                        <li><strong>Foundation:</strong> Curated platform focusing on digital art and creativity</li>
+                        <li><strong>SuperRare:</strong> High-end digital art marketplace with social features</li>
+                        <li><strong>NBA Top Shot:</strong> Officially licensed basketball collectibles</li>
+                        <li><strong>Axie Marketplace:</strong> Gaming-focused marketplace for Axie Infinity assets</li>
+                        <li><strong>LooksRare:</strong> Community-owned marketplace with token rewards</li>
+                    </ul>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>Beyond Digital Art: Real-World Use Cases</h2>
+                        <p>While NFTs gained popularity through digital art and profile pictures, their applications extend far beyond collectibles:</p>
+                        <p><strong>Gaming:</strong> NFTs represent in-game items, characters, and land that players truly own and can trade across games and platforms.</p>
+                        <p><strong>Music & Entertainment:</strong> Artists use NFTs for exclusive content, concert tickets, and fan engagement.</p>
+                        <p><strong>Real Estate:</strong> Virtual land in metaverse platforms and even fractional ownership of physical properties.</p>
+                        <p><strong>Identity & Credentials:</strong> Academic degrees, professional certifications, and membership tokens.</p>
+                    </div>
+                    <div class="content-visual">
+                        <div class="use-cases-demo">
+                            <h4>NFT Use Cases</h4>
+                            <div class="use-case-grid">
+                                <div class="use-case-item">
+                                    <i class="fas fa-gamepad"></i>
+                                    <h5>Gaming Assets</h5>
+                                    <p>Characters, weapons, skins</p>
+                                </div>
+                                <div class="use-case-item">
+                                    <i class="fas fa-music"></i>
+                                    <h5>Music & Media</h5>
+                                    <p>Albums, concert tickets</p>
+                                </div>
+                                <div class="use-case-item">
+                                    <i class="fas fa-home"></i>
+                                    <h5>Virtual Real Estate</h5>
+                                    <p>Metaverse land parcels</p>
+                                </div>
+                                <div class="use-case-item">
+                                    <i class="fas fa-id-card"></i>
+                                    <h5>Identity & Access</h5>
+                                    <p>Memberships, credentials</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>The Creator Economy</h3>
+                    <p>NFTs have revolutionized how creators monetize their work. Artists can sell directly to collectors without galleries, musicians can offer exclusive content to fans, and creators earn royalties from secondary sales automatically through smart contracts.</p>
+                </div>
+
+                <div class="key-points">
+                    <h3>Understanding NFT Metadata</h3>
+                    <ul>
+                        <li><strong>On-chain vs Off-chain:</strong> Some NFT data is stored on blockchain, some on external servers</li>
+                        <li><strong>IPFS Storage:</strong> Decentralized file storage system often used for NFT images</li>
+                        <li><strong>Metadata Standards:</strong> JSON format describing NFT properties and traits</li>
+                        <li><strong>Rarity & Traits:</strong> Algorithmic generation creates different rarity levels</li>
+                        <li><strong>Provenance:</strong> Blockchain records complete ownership history</li>
+                    </ul>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-visual">
+                        <div class="risks-demo">
+                            <h4>NFT Considerations</h4>
+                            <div class="risk-items">
+                                <div class="risk-item positive">
+                                    <i class="fas fa-check-circle"></i>
+                                    <h5>Benefits</h5>
+                                    <ul>
+                                        <li>Proven ownership</li>
+                                        <li>Creator royalties</li>
+                                        <li>Global marketplace</li>
+                                        <li>Programmable features</li>
+                                    </ul>
+                                </div>
+                                <div class="risk-item negative">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                    <h5>Risks & Challenges</h5>
+                                    <ul>
+                                        <li>Market volatility</li>
+                                        <li>Environmental concerns</li>
+                                        <li>Copyright complexities</li>
+                                        <li>Technical barriers</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-text">
+                        <h2>NFT Considerations</h2>
+                        <p><strong>Investment Perspective:</strong> NFT values can be highly volatile and speculative. Like any collectible, value is often determined by community perception and market demand rather than intrinsic utility.</p>
+                        <p><strong>Environmental Impact:</strong> NFTs on energy-intensive blockchains like Ethereum (before the merge) raised environmental concerns. However, many now use more efficient blockchains or Layer 2 solutions.</p>
+                        <p><strong>Legal Considerations:</strong> Owning an NFT doesn't always grant copyright or commercial rights to the underlying asset. Always understand what rights you're actually purchasing.</p>
+                    </div>
+                </div>
+
+                <div class="quiz-section">
+                    <h2>Test Your Knowledge</h2>
+                    <p>Ready to test what you've learned about NFTs?</p>
+                    <div id="quiz-container">
+                        <button class="btn btn-primary" onclick="startNFTQuiz()">Start Quiz</button>
+                    </div>
+                </div>
+
+                <div class="navigation-buttons">
+                    <a href="blockchain.html" class="btn btn-secondary">← Previous: Blockchain</a>
+                    <a href="dao.html" class="btn btn-primary">Next: DAOs →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-cube"></i>
+                    <span>Ethereum University</span>
+                </div>
+                <p>&copy; 2024 Ethereum University. Built for educational purposes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // NFT quiz questions
+        const nftQuestions = [
+            {
+                question: "What does 'non-fungible' mean in the context of NFTs?",
+                options: [
+                    "The token cannot be sold",
+                    "The token is unique and cannot be replicated",
+                    "The token has no value",
+                    "The token cannot be transferred"
+                ],
+                correct: 1
+            },
+            {
+                question: "Which standard is most commonly used for unique NFTs?",
+                options: [
+                    "ERC-20",
+                    "ERC-721",
+                    "ERC-1155",
+                    "ERC-777"
+                ],
+                correct: 1
+            },
+            {
+                question: "What advantage does ERC-1155 have over ERC-721?",
+                options: [
+                    "Better security",
+                    "More expensive to deploy",
+                    "Can handle both fungible and non-fungible tokens",
+                    "Only works for art"
+                ],
+                correct: 2
+            },
+            {
+                question: "Beyond digital art, NFTs can be used for:",
+                options: [
+                    "Gaming assets and virtual real estate",
+                    "Academic credentials and memberships",
+                    "Music and entertainment content",
+                    "All of the above"
+                ],
+                correct: 3
+            }
+        ];
+
+        function startNFTQuiz() {
+            window.quiz = new Quiz(nftQuestions);
+            document.getElementById('quiz-container').innerHTML = quiz.renderQuestion();
+        }
+
+        // Add progress tracking
+        document.addEventListener('DOMContentLoaded', () => {
+            const progress = progressTracker.getModuleProgress('nft');
+            if (progress > 0) {
+                const progressHTML = createProgressBar(progress);
+                document.querySelector('.page-subtitle').insertAdjacentHTML('afterend', progressHTML);
+            }
+        });
+    </script>
+</body>
+</html>

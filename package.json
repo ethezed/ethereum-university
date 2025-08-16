@@ -1,0 +1,33 @@
+{
+  "name": "ethereum-university",
+  "version": "1.0.0",
+  "description": "Educational website teaching blockchain fundamentals, NFTs, DAOs, DeFi, and Layer 2 scaling solutions",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "npx serve .",
+    "dev": "npx live-server"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "education",
+    "nft",
+    "dao",
+    "defi",
+    "layer2",
+    "cryptocurrency",
+    "web3"
+  ],
+  "author": "Ethereum University",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.2.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ethereum-university/ethereum-university.git"
+  },
+  "homepage": "https://ethereum-university.github.io/ethereum-university/"
+}

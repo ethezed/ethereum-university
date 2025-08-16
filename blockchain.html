@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blockchain Fundamentals - Ethereum University</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-cube"></i>
+                <span>Ethereum University</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="blockchain.html" class="nav-link active">Blockchain</a></li>
+                <li><a href="nft.html" class="nav-link">NFTs</a></li>
+                <li><a href="dao.html" class="nav-link">DAOs</a></li>
+                <li><a href="defi.html" class="nav-link">DeFi</a></li>
+                <li><a href="layer2.html" class="nav-link">Layer 2</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Blockchain Fundamentals</h1>
+                <p class="page-subtitle">Master the building blocks of decentralized technology</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>What is a Blockchain?</h2>
+                        <p>A blockchain is a distributed digital ledger that records transactions across multiple computers in a way that makes them extremely difficult to change, hack, or cheat. Think of it as a chain of digital blocks, where each block contains a cryptographically secure record of transactions.</p>
+                        <p>Unlike traditional databases controlled by a single entity, blockchains are decentralized - meaning no single person or organization has control over the entire network. This creates a system where trust is built into the technology itself, rather than relying on intermediaries.</p>
+                    </div>
+                    <div class="content-visual">
+                        <div class="blockchain-demo">
+                            <div class="demo-block">
+                                <h4>Block 1</h4>
+                                <div class="block-content">
+                                    <p><strong>Hash:</strong> 0x1a2b3c...</p>
+                                    <p><strong>Previous:</strong> Genesis</p>
+                                    <p><strong>Data:</strong> Alice → Bob: 5 ETH</p>
+                                </div>
+                            </div>
+                            <div class="demo-arrow">→</div>
+                            <div class="demo-block">
+                                <h4>Block 2</h4>
+                                <div class="block-content">
+                                    <p><strong>Hash:</strong> 0x4d5e6f...</p>
+                                    <p><strong>Previous:</strong> 0x1a2b3c...</p>
+                                    <p><strong>Data:</strong> Bob → Carol: 2 ETH</p>
+                                </div>
+                            </div>
+                            <div class="demo-arrow">→</div>
+                            <div class="demo-block">
+                                <h4>Block 3</h4>
+                                <div class="block-content">
+                                    <p><strong>Hash:</strong> 0x7g8h9i...</p>
+                                    <p><strong>Previous:</strong> 0x4d5e6f...</p>
+                                    <p><strong>Data:</strong> Carol → Dave: 1 ETH</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>Key Properties of Blockchain</h3>
+                    <p><strong>Immutability:</strong> Once data is recorded in a block and added to the chain, it becomes extremely difficult to alter or delete. This is because changing one block would require changing all subsequent blocks, which would require enormous computational power.</p>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-visual">
+                        <div class="consensus-demo">
+                            <h4>Consensus Mechanisms</h4>
+                            <div class="consensus-types">
+                                <div class="consensus-item">
+                                    <i class="fas fa-hammer"></i>
+                                    <h5>Proof of Work</h5>
+                                    <p>Miners compete to solve complex puzzles</p>
+                                </div>
+                                <div class="consensus-item">
+                                    <i class="fas fa-coins"></i>
+                                    <h5>Proof of Stake</h5>
+                                    <p>Validators are chosen based on their stake</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-text">
+                        <h2>Consensus Mechanisms</h2>
+                        <p>For a decentralized network to function, all participants must agree on the current state of the ledger. This agreement is achieved through consensus mechanisms.</p>
+                        <p><strong>Proof of Work (PoW):</strong> Used by Bitcoin, miners compete to solve computational puzzles. The first to solve it gets to add the next block and receive a reward. This requires significant energy but provides strong security.</p>
+                        <p><strong>Proof of Stake (PoS):</strong> Used by Ethereum 2.0, validators are chosen to create new blocks based on the amount of cryptocurrency they "stake" or lock up as collateral. This is more energy-efficient than PoW.</p>
+                    </div>
+                </div>
+
+                <div class="key-points">
+                    <h3>Mining and Validation Process</h3>
+                    <ul>
+                        <li>Transactions are broadcast to the network and collected in a mempool</li>
+                        <li>Miners/validators select transactions and bundle them into a block</li>
+                        <li>The block is validated against network rules (sufficient funds, valid signatures, etc.)</li>
+                        <li>Once validated, the block is added to the blockchain and distributed across the network</li>
+                        <li>The miner/validator receives a reward for their work</li>
+                    </ul>
+                </div>
+
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>Smart Contracts</h2>
+                        <p>Smart contracts are self-executing contracts with the terms directly written into code. They automatically execute when predetermined conditions are met, without the need for intermediaries.</p>
+                        <p>Think of a smart contract like a vending machine: you insert coins (meet the conditions), select your item (trigger the contract), and the machine automatically dispenses your product (executes the contract terms).</p>
+                        <p>Smart contracts enable complex decentralized applications (DApps) including decentralized exchanges, lending protocols, and governance systems.</p>
+                    </div>
+                    <div class="content-visual">
+                        <div class="smart-contract-demo">
+                            <h4>Simple Smart Contract Example</h4>
+                            <div class="code-block">
+                                <pre><code>contract SimpleVoting {
+    mapping(address => bool) public hasVoted;
+    mapping(string => uint) public votes;
+    
+    function vote(string memory candidate) public {
+        require(!hasVoted[msg.sender], "Already voted");
+        hasVoted[msg.sender] = true;
+        votes[candidate]++;
+    }
+}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>Why Blockchain Matters</h3>
+                    <p>Blockchain technology enables <strong>trustless systems</strong> - you don't need to trust other participants because the protocol enforces honest behavior. This opens up possibilities for global, permissionless financial systems, transparent governance, and digital ownership without central authorities.</p>
+                </div>
+
+                <div class="quiz-section">
+                    <h2>Test Your Knowledge</h2>
+                    <p>Ready to test what you've learned about blockchain fundamentals?</p>
+                    <div id="quiz-container">
+                        <button class="btn btn-primary" onclick="startBlockchainQuiz()">Start Quiz</button>
+                    </div>
+                </div>
+
+                <div class="navigation-buttons">
+                    <a href="index.html" class="btn btn-secondary">← Back to Home</a>
+                    <a href="nft.html" class="btn btn-primary">Next: NFTs →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-cube"></i>
+                    <span>Ethereum University</span>
+                </div>
+                <p>&copy; 2024 Ethereum University. Built for educational purposes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Blockchain quiz questions
+        const blockchainQuestions = [
+            {
+                question: "What is the main advantage of blockchain's decentralized nature?",
+                options: [
+                    "It's faster than traditional databases",
+                    "It eliminates the need for trust in central authorities",
+                    "It uses less energy",
+                    "It's easier to program"
+                ],
+                correct: 1
+            },
+            {
+                question: "In Proof of Stake, validators are chosen based on:",
+                options: [
+                    "Their computational power",
+                    "The amount of cryptocurrency they stake",
+                    "How long they've been on the network",
+                    "Random selection"
+                ],
+                correct: 1
+            },
+            {
+                question: "What makes blockchain transactions immutable?",
+                options: [
+                    "They are encrypted",
+                    "They are stored on multiple computers",
+                    "Changing one block requires changing all subsequent blocks",
+                    "They are validated by miners"
+                ],
+                correct: 2
+            },
+            {
+                question: "Smart contracts are:",
+                options: [
+                    "Legal documents stored on blockchain",
+                    "Self-executing code that runs when conditions are met",
+                    "Contracts that are smarter than regular contracts",
+                    "Agreements between smart people"
+                ],
+                correct: 1
+            }
+        ];
+
+        function startBlockchainQuiz() {
+            window.quiz = new Quiz(blockchainQuestions);
+            document.getElementById('quiz-container').innerHTML = quiz.renderQuestion();
+        }
+
+        // Add progress tracking
+        document.addEventListener('DOMContentLoaded', () => {
+            const progress = progressTracker.getModuleProgress('blockchain');
+            if (progress > 0) {
+                const progressHTML = createProgressBar(progress);
+                document.querySelector('.page-subtitle').insertAdjacentHTML('afterend', progressHTML);
+            }
+        });
+    </script>
+</body>
+</html>
